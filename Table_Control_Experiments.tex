@@ -1,0 +1,43 @@
+\begin{tabular}{llrrr}
+\toprule
+ & condition & Original ANC & Shuffled-label negative control & Identity positive control \\
+configuration & method &  &  &  \\
+\midrule
+\multirow[t]{3}{*}{Conv1D V1 16-bit} & Logistic Regression & 63.1250 & 49.8906 & 100.0000 \\
+ & Random Forest & 50.3125 & 49.4719 & 93.0625 \\
+ & Ridge & 61.5000 & 49.8000 & 100.0000 \\
+\cline{1-5}
+\multirow[t]{3}{*}{Conv1D V1 32-bit} & Logistic Regression & 53.3750 & 50.5547 & 100.0000 \\
+ & Random Forest & 53.4375 & 51.4406 & 83.3125 \\
+ & Ridge & 53.6250 & 50.4000 & 100.0000 \\
+\cline{1-5}
+\multirow[t]{3}{*}{Conv1D V1 64-bit} & Logistic Regression & 52.9531 & 50.1617 & 99.5312 \\
+ & Random Forest & 51.6719 & 49.6063 & 68.9062 \\
+ & Ridge & 52.8750 & 50.1789 & 100.0000 \\
+\cline{1-5}
+\multirow[t]{3}{*}{Conv1D V2 128-bit} & Logistic Regression & 51.0938 & 50.0918 & 90.9688 \\
+ & Random Forest & 49.8750 & 50.3641 & 60.9219 \\
+ & Ridge & 50.8203 & 50.0457 & 95.2656 \\
+\cline{1-5}
+\multirow[t]{3}{*}{Conv1D V2 256-bit} & Logistic Regression & 50.6055 & 50.0379 & 77.3477 \\
+ & Random Forest & 50.3086 & 50.2598 & 55.7578 \\
+ & Ridge & 50.4141 & 49.9662 & 77.9414 \\
+\cline{1-5}
+\multirow[t]{3}{*}{MLP V1 128-bit} & Logistic Regression & 77.1953 & 50.1703 & 90.9688 \\
+ & Random Forest & 56.3984 & 50.3715 & 61.3828 \\
+ & Ridge & 78.1250 & 50.2348 & 95.2656 \\
+\cline{1-5}
+\multirow[t]{3}{*}{MLP V1 16-bit} & Logistic Regression & 56.2500 & 49.7375 & 100.0000 \\
+ & Random Forest & 53.3125 & 49.4156 & 94.1875 \\
+ & Ridge & 55.1250 & 49.9375 & 100.0000 \\
+\cline{1-5}
+\multirow[t]{3}{*}{MLP V1 32-bit} & Logistic Regression & 65.7812 & 49.7906 & 100.0000 \\
+ & Random Forest & 56.9688 & 49.7453 & 81.4375 \\
+ & Ridge & 65.6875 & 49.9688 & 100.0000 \\
+\cline{1-5}
+\multirow[t]{3}{*}{MLP V1 64-bit} & Logistic Regression & 86.1875 & 49.8719 & 99.5312 \\
+ & Random Forest & 60.7344 & 49.4734 & 69.6562 \\
+ & Ridge & 89.1719 & 49.8930 & 100.0000 \\
+\cline{1-5}
+\bottomrule
+\end{tabular}

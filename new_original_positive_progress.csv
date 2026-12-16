@@ -1,0 +1,181 @@
+configuration,bits,dataset_id,method,condition,correct_bits,total_bits,accuracy_percent,exact_recovery
+MLP V1 32-bit,32,1,Ridge,Original ANC,207,320,64.6875,0
+MLP V1 32-bit,32,1,Ridge,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,1,Logistic Regression,Original ANC,218,320,68.125,0
+MLP V1 32-bit,32,1,Logistic Regression,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,1,Random Forest,Original ANC,185,320,57.8125,0
+MLP V1 32-bit,32,1,Random Forest,Identity positive control,269,320,84.0625,0
+MLP V1 32-bit,32,2,Ridge,Original ANC,201,320,62.8125,0
+MLP V1 32-bit,32,2,Ridge,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,2,Logistic Regression,Original ANC,201,320,62.8125,0
+MLP V1 32-bit,32,2,Logistic Regression,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,2,Random Forest,Original ANC,165,320,51.5625,0
+MLP V1 32-bit,32,2,Random Forest,Identity positive control,260,320,81.25,0
+MLP V1 32-bit,32,3,Ridge,Original ANC,215,320,67.1875,0
+MLP V1 32-bit,32,3,Ridge,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,3,Logistic Regression,Original ANC,215,320,67.1875,0
+MLP V1 32-bit,32,3,Logistic Regression,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,3,Random Forest,Original ANC,185,320,57.8125,0
+MLP V1 32-bit,32,3,Random Forest,Identity positive control,263,320,82.1875,0
+MLP V1 32-bit,32,4,Ridge,Original ANC,196,320,61.25,0
+MLP V1 32-bit,32,4,Ridge,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,4,Logistic Regression,Original ANC,200,320,62.5,0
+MLP V1 32-bit,32,4,Logistic Regression,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,4,Random Forest,Original ANC,177,320,55.3125,0
+MLP V1 32-bit,32,4,Random Forest,Identity positive control,256,320,80.0,0
+MLP V1 32-bit,32,5,Ridge,Original ANC,213,320,66.5625,0
+MLP V1 32-bit,32,5,Ridge,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,5,Logistic Regression,Original ANC,213,320,66.5625,0
+MLP V1 32-bit,32,5,Logistic Regression,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,5,Random Forest,Original ANC,190,320,59.375,0
+MLP V1 32-bit,32,5,Random Forest,Identity positive control,264,320,82.5,0
+MLP V1 32-bit,32,6,Ridge,Original ANC,210,320,65.625,0
+MLP V1 32-bit,32,6,Ridge,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,6,Logistic Regression,Original ANC,205,320,64.0625,0
+MLP V1 32-bit,32,6,Logistic Regression,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,6,Random Forest,Original ANC,186,320,58.125,0
+MLP V1 32-bit,32,6,Random Forest,Identity positive control,261,320,81.5625,0
+MLP V1 32-bit,32,7,Ridge,Original ANC,214,320,66.875,0
+MLP V1 32-bit,32,7,Ridge,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,7,Logistic Regression,Original ANC,211,320,65.9375,0
+MLP V1 32-bit,32,7,Logistic Regression,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,7,Random Forest,Original ANC,180,320,56.25,0
+MLP V1 32-bit,32,7,Random Forest,Identity positive control,256,320,80.0,0
+MLP V1 32-bit,32,8,Ridge,Original ANC,213,320,66.5625,0
+MLP V1 32-bit,32,8,Ridge,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,8,Logistic Regression,Original ANC,209,320,65.3125,0
+MLP V1 32-bit,32,8,Logistic Regression,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,8,Random Forest,Original ANC,185,320,57.8125,0
+MLP V1 32-bit,32,8,Random Forest,Identity positive control,260,320,81.25,0
+MLP V1 32-bit,32,9,Ridge,Original ANC,219,320,68.4375,0
+MLP V1 32-bit,32,9,Ridge,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,9,Logistic Regression,Original ANC,218,320,68.125,0
+MLP V1 32-bit,32,9,Logistic Regression,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,9,Random Forest,Original ANC,184,320,57.5,0
+MLP V1 32-bit,32,9,Random Forest,Identity positive control,264,320,82.5,0
+MLP V1 32-bit,32,10,Ridge,Original ANC,214,320,66.875,0
+MLP V1 32-bit,32,10,Ridge,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,10,Logistic Regression,Original ANC,215,320,67.1875,0
+MLP V1 32-bit,32,10,Logistic Regression,Identity positive control,320,320,100.0,10
+MLP V1 32-bit,32,10,Random Forest,Original ANC,186,320,58.125,0
+MLP V1 32-bit,32,10,Random Forest,Identity positive control,253,320,79.0625,0
+MLP V1 64-bit,64,1,Ridge,Original ANC,567,640,88.59375,0
+MLP V1 64-bit,64,1,Ridge,Identity positive control,640,640,100.0,10
+MLP V1 64-bit,64,1,Logistic Regression,Original ANC,541,640,84.53125,0
+MLP V1 64-bit,64,1,Logistic Regression,Identity positive control,637,640,99.53125,7
+MLP V1 64-bit,64,1,Random Forest,Original ANC,378,640,59.0625,0
+MLP V1 64-bit,64,1,Random Forest,Identity positive control,451,640,70.46875,0
+MLP V1 64-bit,64,2,Ridge,Original ANC,564,640,88.125,0
+MLP V1 64-bit,64,2,Ridge,Identity positive control,640,640,100.0,10
+MLP V1 64-bit,64,2,Logistic Regression,Original ANC,545,640,85.15625,0
+MLP V1 64-bit,64,2,Logistic Regression,Identity positive control,637,640,99.53125,7
+MLP V1 64-bit,64,2,Random Forest,Original ANC,381,640,59.53125,0
+MLP V1 64-bit,64,2,Random Forest,Identity positive control,418,640,65.3125,0
+MLP V1 64-bit,64,3,Ridge,Original ANC,571,640,89.21875,0
+MLP V1 64-bit,64,3,Ridge,Identity positive control,640,640,100.0,10
+MLP V1 64-bit,64,3,Logistic Regression,Original ANC,553,640,86.40625,0
+MLP V1 64-bit,64,3,Logistic Regression,Identity positive control,636,640,99.375,6
+MLP V1 64-bit,64,3,Random Forest,Original ANC,402,640,62.8125,0
+MLP V1 64-bit,64,3,Random Forest,Identity positive control,444,640,69.375,0
+MLP V1 64-bit,64,4,Ridge,Original ANC,571,640,89.21875,0
+MLP V1 64-bit,64,4,Ridge,Identity positive control,640,640,100.0,10
+MLP V1 64-bit,64,4,Logistic Regression,Original ANC,562,640,87.8125,0
+MLP V1 64-bit,64,4,Logistic Regression,Identity positive control,635,640,99.21875,7
+MLP V1 64-bit,64,4,Random Forest,Original ANC,412,640,64.375,0
+MLP V1 64-bit,64,4,Random Forest,Identity positive control,473,640,73.90625,0
+MLP V1 64-bit,64,5,Ridge,Original ANC,586,640,91.5625,0
+MLP V1 64-bit,64,5,Ridge,Identity positive control,640,640,100.0,10
+MLP V1 64-bit,64,5,Logistic Regression,Original ANC,570,640,89.0625,0
+MLP V1 64-bit,64,5,Logistic Regression,Identity positive control,639,640,99.84375,9
+MLP V1 64-bit,64,5,Random Forest,Original ANC,382,640,59.6875,0
+MLP V1 64-bit,64,5,Random Forest,Identity positive control,425,640,66.40625,0
+MLP V1 64-bit,64,6,Ridge,Original ANC,578,640,90.3125,0
+MLP V1 64-bit,64,6,Ridge,Identity positive control,640,640,100.0,10
+MLP V1 64-bit,64,6,Logistic Regression,Original ANC,566,640,88.4375,0
+MLP V1 64-bit,64,6,Logistic Regression,Identity positive control,637,640,99.53125,8
+MLP V1 64-bit,64,6,Random Forest,Original ANC,391,640,61.09375,0
+MLP V1 64-bit,64,6,Random Forest,Identity positive control,450,640,70.3125,0
+MLP V1 64-bit,64,7,Ridge,Original ANC,550,640,85.9375,0
+MLP V1 64-bit,64,7,Ridge,Identity positive control,640,640,100.0,10
+MLP V1 64-bit,64,7,Logistic Regression,Original ANC,539,640,84.21875,0
+MLP V1 64-bit,64,7,Logistic Regression,Identity positive control,635,640,99.21875,6
+MLP V1 64-bit,64,7,Random Forest,Original ANC,393,640,61.40625,0
+MLP V1 64-bit,64,7,Random Forest,Identity positive control,444,640,69.375,0
+MLP V1 64-bit,64,8,Ridge,Original ANC,584,640,91.25,0
+MLP V1 64-bit,64,8,Ridge,Identity positive control,640,640,100.0,10
+MLP V1 64-bit,64,8,Logistic Regression,Original ANC,553,640,86.40625,0
+MLP V1 64-bit,64,8,Logistic Regression,Identity positive control,640,640,100.0,10
+MLP V1 64-bit,64,8,Random Forest,Original ANC,402,640,62.8125,0
+MLP V1 64-bit,64,8,Random Forest,Identity positive control,471,640,73.59375,0
+MLP V1 64-bit,64,9,Ridge,Original ANC,565,640,88.28125,0
+MLP V1 64-bit,64,9,Ridge,Identity positive control,640,640,100.0,10
+MLP V1 64-bit,64,9,Logistic Regression,Original ANC,545,640,85.15625,0
+MLP V1 64-bit,64,9,Logistic Regression,Identity positive control,636,640,99.375,7
+MLP V1 64-bit,64,9,Random Forest,Original ANC,372,640,58.125,0
+MLP V1 64-bit,64,9,Random Forest,Identity positive control,426,640,66.5625,0
+MLP V1 64-bit,64,10,Ridge,Original ANC,571,640,89.21875,0
+MLP V1 64-bit,64,10,Ridge,Identity positive control,640,640,100.0,10
+MLP V1 64-bit,64,10,Logistic Regression,Original ANC,542,640,84.6875,0
+MLP V1 64-bit,64,10,Logistic Regression,Identity positive control,638,640,99.6875,8
+MLP V1 64-bit,64,10,Random Forest,Original ANC,374,640,58.4375,0
+MLP V1 64-bit,64,10,Random Forest,Identity positive control,456,640,71.25,0
+MLP V1 128-bit,128,1,Ridge,Original ANC,984,1280,76.875,0
+MLP V1 128-bit,128,1,Ridge,Identity positive control,1230,1280,96.09375,1
+MLP V1 128-bit,128,1,Logistic Regression,Original ANC,977,1280,76.328125,0
+MLP V1 128-bit,128,1,Logistic Regression,Identity positive control,1169,1280,91.328125,0
+MLP V1 128-bit,128,1,Random Forest,Original ANC,735,1280,57.421875,0
+MLP V1 128-bit,128,1,Random Forest,Identity positive control,796,1280,62.1875,0
+MLP V1 128-bit,128,2,Ridge,Original ANC,995,1280,77.734375,0
+MLP V1 128-bit,128,2,Ridge,Identity positive control,1218,1280,95.15625,0
+MLP V1 128-bit,128,2,Logistic Regression,Original ANC,987,1280,77.109375,0
+MLP V1 128-bit,128,2,Logistic Regression,Identity positive control,1163,1280,90.859375,0
+MLP V1 128-bit,128,2,Random Forest,Original ANC,711,1280,55.546875,0
+MLP V1 128-bit,128,2,Random Forest,Identity positive control,761,1280,59.453125,0
+MLP V1 128-bit,128,3,Ridge,Original ANC,1008,1280,78.75,0
+MLP V1 128-bit,128,3,Ridge,Identity positive control,1228,1280,95.9375,1
+MLP V1 128-bit,128,3,Logistic Regression,Original ANC,981,1280,76.640625,0
+MLP V1 128-bit,128,3,Logistic Regression,Identity positive control,1179,1280,92.109375,0
+MLP V1 128-bit,128,3,Random Forest,Original ANC,723,1280,56.484375,0
+MLP V1 128-bit,128,3,Random Forest,Identity positive control,788,1280,61.5625,0
+MLP V1 128-bit,128,4,Ridge,Original ANC,1015,1280,79.296875,0
+MLP V1 128-bit,128,4,Ridge,Identity positive control,1228,1280,95.9375,0
+MLP V1 128-bit,128,4,Logistic Regression,Original ANC,1005,1280,78.515625,0
+MLP V1 128-bit,128,4,Logistic Regression,Identity positive control,1178,1280,92.03125,0
+MLP V1 128-bit,128,4,Random Forest,Original ANC,721,1280,56.328125,0
+MLP V1 128-bit,128,4,Random Forest,Identity positive control,797,1280,62.265625,0
+MLP V1 128-bit,128,5,Ridge,Original ANC,1001,1280,78.203125,0
+MLP V1 128-bit,128,5,Ridge,Identity positive control,1217,1280,95.078125,0
+MLP V1 128-bit,128,5,Logistic Regression,Original ANC,999,1280,78.046875,0
+MLP V1 128-bit,128,5,Logistic Regression,Identity positive control,1164,1280,90.9375,0
+MLP V1 128-bit,128,5,Random Forest,Original ANC,717,1280,56.015625,0
+MLP V1 128-bit,128,5,Random Forest,Identity positive control,781,1280,61.015625,0
+MLP V1 128-bit,128,6,Ridge,Original ANC,1001,1280,78.203125,0
+MLP V1 128-bit,128,6,Ridge,Identity positive control,1216,1280,95.0,0
+MLP V1 128-bit,128,6,Logistic Regression,Original ANC,983,1280,76.796875,0
+MLP V1 128-bit,128,6,Logistic Regression,Identity positive control,1163,1280,90.859375,0
+MLP V1 128-bit,128,6,Random Forest,Original ANC,723,1280,56.484375,0
+MLP V1 128-bit,128,6,Random Forest,Identity positive control,796,1280,62.1875,0
+MLP V1 128-bit,128,7,Ridge,Original ANC,986,1280,77.03125,0
+MLP V1 128-bit,128,7,Ridge,Identity positive control,1215,1280,94.921875,0
+MLP V1 128-bit,128,7,Logistic Regression,Original ANC,990,1280,77.34375,0
+MLP V1 128-bit,128,7,Logistic Regression,Identity positive control,1163,1280,90.859375,0
+MLP V1 128-bit,128,7,Random Forest,Original ANC,715,1280,55.859375,0
+MLP V1 128-bit,128,7,Random Forest,Identity positive control,775,1280,60.546875,0
+MLP V1 128-bit,128,8,Ridge,Original ANC,1013,1280,79.140625,0
+MLP V1 128-bit,128,8,Ridge,Identity positive control,1220,1280,95.3125,0
+MLP V1 128-bit,128,8,Logistic Regression,Original ANC,1009,1280,78.828125,0
+MLP V1 128-bit,128,8,Logistic Regression,Identity positive control,1162,1280,90.78125,0
+MLP V1 128-bit,128,8,Random Forest,Original ANC,735,1280,57.421875,0
+MLP V1 128-bit,128,8,Random Forest,Identity positive control,782,1280,61.09375,0
+MLP V1 128-bit,128,9,Ridge,Original ANC,1003,1280,78.359375,0
+MLP V1 128-bit,128,9,Ridge,Identity positive control,1208,1280,94.375,0
+MLP V1 128-bit,128,9,Logistic Regression,Original ANC,982,1280,76.71875,0
+MLP V1 128-bit,128,9,Logistic Regression,Identity positive control,1155,1280,90.234375,0
+MLP V1 128-bit,128,9,Random Forest,Original ANC,725,1280,56.640625,0
+MLP V1 128-bit,128,9,Random Forest,Identity positive control,817,1280,63.828125,0
+MLP V1 128-bit,128,10,Ridge,Original ANC,994,1280,77.65625,0
+MLP V1 128-bit,128,10,Ridge,Identity positive control,1214,1280,94.84375,0
+MLP V1 128-bit,128,10,Logistic Regression,Original ANC,968,1280,75.625,0
+MLP V1 128-bit,128,10,Logistic Regression,Identity positive control,1148,1280,89.6875,0
+MLP V1 128-bit,128,10,Random Forest,Original ANC,714,1280,55.78125,0
+MLP V1 128-bit,128,10,Random Forest,Identity positive control,764,1280,59.6875,0

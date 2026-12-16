@@ -1,0 +1,10 @@
+configuration,plaintext_overlap,ciphertext_overlap,key_overlap,duplicate_key_occurrences
+Conv1D V1 16-bit,0,0,1,2
+Conv1D V1 32-bit,0,0,0,0
+Conv1D V1 64-bit,0,0,0,0
+Conv1D V2 128-bit,0,0,0,0
+Conv1D V2 256-bit,0,0,0,0
+MLP V1 16-bit,1,0,2,3
+MLP V1 32-bit,0,0,0,0
+MLP V1 64-bit,0,0,0,0
+MLP V1 128-bit,0,0,0,0

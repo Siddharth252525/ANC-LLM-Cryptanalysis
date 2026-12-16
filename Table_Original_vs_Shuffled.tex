@@ -1,0 +1,33 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+configuration & method & mean\_original\_minus\_shuffled\_pp & sd\_difference\_pp & ci95\_lower\_pp & ci95\_upper\_pp & paired\_t\_p\_value\_unadjusted & holm\_p & significant\_after\_holm \\
+\midrule
+Conv1D V1 16-bit & Logistic Regression & 13.2344 & 3.95456 & 10.4055 & 16.0633 & 2.22854e-06 & 4.01138e-05 & True \\
+Conv1D V1 16-bit & Random Forest & 0.840625 & 4.16011 & -2.13534 & 3.81659 & 0.538747 & 1 & False \\
+Conv1D V1 16-bit & Ridge & 11.7 & 3.45608 & 9.22767 & 14.1723 & 2.02333e-06 & 3.84432e-05 & True \\
+Conv1D V1 32-bit & Logistic Regression & 2.82031 & 3.08675 & 0.612187 & 5.02844 & 0.017904 & 0.143232 & False \\
+Conv1D V1 32-bit & Random Forest & 1.99687 & 2.29144 & 0.357678 & 3.63607 & 0.0222658 & 0.15586 & False \\
+Conv1D V1 32-bit & Ridge & 3.225 & 2.46892 & 1.45884 & 4.99116 & 0.00255683 & 0.030682 & True \\
+Conv1D V1 64-bit & Logistic Regression & 2.79141 & 1.39654 & 1.79238 & 3.79043 & 0.000137555 & 0.00220088 & True \\
+Conv1D V1 64-bit & Random Forest & 2.06562 & 1.27957 & 1.15028 & 2.98097 & 0.000640886 & 0.0089724 & True \\
+Conv1D V1 64-bit & Ridge & 2.69609 & 2.10068 & 1.19336 & 4.19883 & 0.00284795 & 0.0313275 & True \\
+Conv1D V2 128-bit & Logistic Regression & 1.00195 & 1.04054 & 0.257593 & 1.74631 & 0.013905 & 0.125145 & False \\
+Conv1D V2 128-bit & Random Forest & -0.489063 & 0.686703 & -0.9803 & 0.00217488 & 0.0508251 & 0.304951 & False \\
+Conv1D V2 128-bit & Ridge & 0.774609 & 1.33189 & -0.178171 & 1.72739 & 0.0990482 & 0.460429 & False \\
+Conv1D V2 256-bit & Logistic Regression & 0.567578 & 0.952229 & -0.113605 & 1.24876 & 0.0920858 & 0.460429 & False \\
+Conv1D V2 256-bit & Random Forest & 0.0488281 & 0.596925 & -0.378187 & 0.475843 & 0.801707 & 1 & False \\
+Conv1D V2 256-bit & Ridge & 0.447852 & 0.979446 & -0.252802 & 1.1485 & 0.182099 & 0.546297 & False \\
+MLP V1 128-bit & Logistic Regression & 27.025 & 1.0837 & 26.2498 & 27.8002 & 4.29138e-14 & 1.11576e-12 & True \\
+MLP V1 128-bit & Random Forest & 6.02695 & 0.894019 & 5.38741 & 6.6665 & 5.16735e-09 & 1.08514e-07 & True \\
+MLP V1 128-bit & Ridge & 27.8902 & 0.80329 & 27.3156 & 28.4649 & 2.18942e-15 & 5.91142e-14 & True \\
+MLP V1 16-bit & Logistic Regression & 6.5125 & 3.49731 & 4.01068 & 9.01432 & 0.000232326 & 0.0034849 & True \\
+MLP V1 16-bit & Random Forest & 3.89688 & 3.23128 & 1.58535 & 6.2084 & 0.00412991 & 0.0412991 & True \\
+MLP V1 16-bit & Ridge & 5.1875 & 3.8156 & 2.45798 & 7.91702 & 0.00199277 & 0.025906 & True \\
+MLP V1 32-bit & Logistic Regression & 15.9906 & 1.62455 & 14.8285 & 17.1528 & 1.78755e-10 & 4.11135e-09 & True \\
+MLP V1 32-bit & Random Forest & 7.22344 & 2.20513 & 5.64599 & 8.80089 & 2.66625e-06 & 4.53262e-05 & True \\
+MLP V1 32-bit & Ridge & 15.7188 & 1.89456 & 14.3635 & 17.074 & 8.19601e-10 & 1.80312e-08 & True \\
+MLP V1 64-bit & Logistic Regression & 36.3156 & 1.91858 & 34.9432 & 37.6881 & 5.10966e-13 & 1.22632e-11 & True \\
+MLP V1 64-bit & Random Forest & 11.2609 & 1.79283 & 9.97842 & 12.5435 & 9.64871e-09 & 1.92974e-07 & True \\
+MLP V1 64-bit & Ridge & 39.2789 & 1.5758 & 38.1516 & 40.4062 & 4.30905e-14 & 1.11576e-12 & True \\
+\bottomrule
+\end{tabular}

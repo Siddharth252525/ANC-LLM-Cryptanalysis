@@ -1,0 +1,13 @@
+architecture,version,bits,configuration,seed,best_bob_epoch,bob_at_best_percent,eve_at_best_percent,bob_eve_gap_pp,max_eve_percent,final_epoch,final_bob_percent,final_eve_percent,n_checkpoints,source
+Conv1D,V1,16,Conv1D V1 16-bit,49,8000,96.8048,53.3844,43.4204,68.8446,15000,96.77120000000001,53.4637,31,/content/drive/MyDrive/ANC_Research/results_conv_16_seed49/training_metrics.csv
+Conv1D,V1,32,Conv1D V1 32-bit,49,19500,97.9507,55.332899999999995,42.6178,59.5078,20000,97.8973,55.461099999999995,41,/content/drive/MyDrive/ANC_Research/results_conv_32_seed49/training_metrics.csv
+Conv1D,V1,64,Conv1D V1 64-bit,49,39000,90.0742,55.779999999999994,34.29420000000001,58.5114,40000,90.0528,55.8929,81,/content/drive/MyDrive/ANC_Research/results_conv_64_seed49/training_metrics.csv
+Conv1D,V1,128,Conv1D V1 128-bit,49,8000,50.101099999999995,50.080499999999994,0.020600000000001728,50.155300000000004,30000,50.0729,50.1209,61,/content/drive/MyDrive/ANC_Research/results_conv_128_seed49/training_metrics.csv
+Conv1D,V1,256,Conv1D V1 256-bit,49,35000,68.95790000000001,56.8087,12.149200000000008,58.3942,35000,68.95790000000001,56.8087,71,/content/drive/MyDrive/ANC_Research/results_conv_256_seed49/training_metrics.csv
+Conv1D,V2,128,Conv1D V2 128-bit,49,30000,94.9871,55.073899999999995,39.9132,82.4684,30000,94.9871,55.073899999999995,61,/content/drive/MyDrive/ANC_Research/v2_conv_128_seed49/training_metrics.csv
+Conv1D,V2,256,Conv1D V2 256-bit,49,35000,90.6347,55.9479,34.6868,75.6611,35000,90.6347,55.9479,71,/content/drive/MyDrive/ANC_Research/v2_conv_256_seed49/training_metrics.csv
+MLP,V1,16,MLP V1 16-bit,49,5500,99.765,56.506299999999996,43.258700000000005,69.3939,12000,99.47510000000001,57.28450000000001,25,/content/drive/MyDrive/ANC_Research/results_mlp_16_seed49/training_metrics.csv
+MLP,V1,32,MLP V1 32-bit,49,11000,99.60480000000001,56.221,43.383800000000015,70.517,16000,99.3347,56.74439999999999,33,/content/drive/MyDrive/ANC_Research/results_mlp_32_seed49/training_metrics.csv
+MLP,V1,64,MLP V1 64-bit,49,16000,98.6534,53.8666,44.78680000000001,68.3258,20000,98.6382,56.1264,41,/content/drive/MyDrive/ANC_Research/results_mlp_64_seed49/training_metrics.csv
+MLP,V1,128,MLP V1 128-bit,49,24000,93.13850000000001,53.537800000000004,39.6007,69.3127,25000,92.93979999999999,53.03,51,/content/drive/MyDrive/ANC_Research/results_mlp_128_seed49/training_metrics.csv
+MLP,V1,256,MLP V1 256-bit,49,5000,68.53620000000001,60.961200000000005,7.575000000000003,69.05630000000001,30000,67.3149,61.356500000000004,61,/content/drive/MyDrive/ANC_Research/results_mlp_256_seed49/training_metrics.csv

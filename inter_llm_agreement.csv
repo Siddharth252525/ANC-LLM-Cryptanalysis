@@ -1,0 +1,10 @@
+configuration,predictions,identical_predictions,matching_bits,total_bits,bit_agreement_percent
+Conv1D V1 16-bit,100,0,788,1600,49.25
+Conv1D V1 32-bit,100,0,1569,3200,49.03125
+Conv1D V1 64-bit,100,0,3216,6400,50.25
+Conv1D V2 128-bit,100,0,6387,12800,49.8984375
+Conv1D V2 256-bit,100,0,12750,25600,49.8046875
+MLP V1 128-bit,100,3,11048,12800,86.3125
+MLP V1 16-bit,100,0,955,1600,59.6875
+MLP V1 32-bit,100,78,3168,3200,99.0
+MLP V1 64-bit,100,68,6335,6400,98.984375
