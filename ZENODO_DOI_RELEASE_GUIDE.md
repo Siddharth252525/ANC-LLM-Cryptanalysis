@@ -1,7 +1,7 @@
 # Create a DOI for this ANC Research Repository
 
 ## Status
-The repository is publicly visible and ready to **begin** Zenodo archiving. DOI **not yet issued**.
+The repository is publicly visible and ready to **begin** Zenodo archiving. DOI issued: **https://doi.org/10.5281/zenodo.25275547**.
 
 ## Recommended release metadata
 
@@ -14,7 +14,11 @@ The repository is publicly visible and ready to **begin** Zenodo archiving. DOI 
 - **Creators:** Enter the actual code/data creators and verified affiliations in Zenodo. Do not assume manuscript author order or list unconfirmed contributors.
 - **License:** Choose deliberately in GitHub/Zenodo. Public availability is not equivalent to granting an open-source license.
 
-## Exact next steps
+## Published archive record
+
+Zenodo displayed GitHub release **v1.0.1** as **Published** with DOI **https://doi.org/10.5281/zenodo.25275547** on 16 December 2026. This is an archival code-and-data DOI, not a DOI for a journal article.
+
+## Original release procedure (completed)
 
 1. Open https://zenodo.org/ and sign in via GitHub, authorizing Zenodo's GitHub integration.
 2. Open the Zenodo account profile menu > GitHub, click **Sync now**, and enable the `Siddharth252525/ANC-LLM-Cryptanalysis` repository. Confirm it shows enabled.
@@ -47,9 +51,9 @@ The repository is publicly visible and ready to **begin** Zenodo archiving. DOI 
 
 After the DOI is issued, provide a **real URL** in Data Availability and Code Availability, e.g.:
 
-> Data availability: The synthetic datasets, scored predictions and derived analyses supporting this study are available in the versioned research archive at https://doi.org/ACTUAL_DOI. Availability limitations are described in the repository README.
+> Data availability: The synthetic datasets, scored predictions and derived analyses supporting this study are available in the versioned research archive at https://doi.org/10.5281/zenodo.25275547. Availability limitations are described in the repository README.
 
-> Code availability: The archived ANC implementations and associated evaluation scripts are available at https://doi.org/ACTUAL_DOI. Model weights and exact original LLM inference provenance have the limitations noted in the archive.
+> Code availability: The archived ANC implementations and associated evaluation scripts are available at https://doi.org/10.5281/zenodo.25275547. Model weights and exact original LLM inference provenance have the limitations noted in the archive.
 
 Never submit placeholder DOI text as if it is real.
 
