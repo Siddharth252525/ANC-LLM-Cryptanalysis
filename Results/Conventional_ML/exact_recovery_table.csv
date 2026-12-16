@@ -1,0 +1,10 @@
+configuration,ChatGPT,Claude,Logistic Regression,Ridge,Random Forest
+Conv1D V1 16-bit,0,0,0,0,0
+Conv1D V1 32-bit,0,0,0,0,0
+Conv1D V1 64-bit,0,0,0,0,0
+Conv1D V2 128-bit,0,0,0,0,0
+Conv1D V2 256-bit,0,0,0,0,0
+MLP V1 16-bit,0,0,0,0,0
+MLP V1 32-bit,0,0,0,0,0
+MLP V1 64-bit,5,7,0,0,0
+MLP V1 128-bit,0,0,0,0,0

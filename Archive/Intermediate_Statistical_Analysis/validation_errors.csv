@@ -1,0 +1,4 @@
+configuration,error
+Conv1D V1 16-bit,"ValueError('Unable to parse string ""False"" at position 0')"
+Conv1D V1 32-bit,"ValueError('Unable to parse string ""False"" at position 0')"
+Conv1D V1 64-bit,"ValueError('Unable to parse string ""False"" at position 0')"

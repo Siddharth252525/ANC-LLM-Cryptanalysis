@@ -1,0 +1,6 @@
+method,correct_bits,total_bits,bit_accuracy_percent,exact_recovery
+chatgpt,3437,6400,53.703125,0
+all_zero,3234,6400,50.53125,0
+claude,3203,6400,50.046875,0
+all_one,3166,6400,49.46875,0
+position_majority,3142,6400,49.09375,0

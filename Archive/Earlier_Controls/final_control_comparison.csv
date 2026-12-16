@@ -1,0 +1,28 @@
+configuration,method,Original ANC,Shuffled-label negative control,Identity positive control
+Conv1D V1 16-bit,Logistic Regression,63.125,49.890625,100.0
+Conv1D V1 16-bit,Random Forest,50.3125,49.471875,93.0625
+Conv1D V1 16-bit,Ridge,61.5,49.8,100.0
+Conv1D V1 32-bit,Logistic Regression,53.375,50.5546875,100.0
+Conv1D V1 32-bit,Random Forest,53.4375,51.440625,83.3125
+Conv1D V1 32-bit,Ridge,53.625,50.4,100.0
+Conv1D V1 64-bit,Logistic Regression,52.953125,50.16171875,99.53125
+Conv1D V1 64-bit,Random Forest,51.671875,49.60625,68.90625
+Conv1D V1 64-bit,Ridge,52.875,50.17890625,100.0
+Conv1D V2 128-bit,Logistic Regression,51.09375,50.091796875,90.96875
+Conv1D V2 128-bit,Random Forest,49.875,50.3640625,60.921875
+Conv1D V2 128-bit,Ridge,50.8203125,50.045703125,95.265625
+Conv1D V2 256-bit,Logistic Regression,50.60546875,50.037890625,77.34765625
+Conv1D V2 256-bit,Random Forest,50.30859375,50.259765625,55.7578125
+Conv1D V2 256-bit,Ridge,50.4140625,49.9662109375,77.94140625
+MLP V1 128-bit,Logistic Regression,77.1953125,50.1703125,90.96875
+MLP V1 128-bit,Random Forest,56.3984375,50.371484375,61.3828125
+MLP V1 128-bit,Ridge,78.125,50.234765625,95.265625
+MLP V1 16-bit,Logistic Regression,56.25,49.7375,100.0
+MLP V1 16-bit,Random Forest,53.3125,49.415625,94.1875
+MLP V1 16-bit,Ridge,55.125,49.9375,100.0
+MLP V1 32-bit,Logistic Regression,65.78125,49.790625,100.0
+MLP V1 32-bit,Random Forest,56.96875,49.7453125,81.4375
+MLP V1 32-bit,Ridge,65.6875,49.96875,100.0
+MLP V1 64-bit,Logistic Regression,86.1875,49.871875,99.53125
+MLP V1 64-bit,Random Forest,60.734375,49.4734375,69.65625
+MLP V1 64-bit,Ridge,89.171875,49.89296875,100.0

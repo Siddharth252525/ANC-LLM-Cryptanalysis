@@ -1,0 +1,22 @@
+{
+  "mode": "dataset",
+  "epochs": 12000,
+  "batch": 256,
+  "ab_lr": 0.0015,
+  "eve_lr": 0.001,
+  "eve_steps": 1,
+  "warmup": 600,
+  "eval_every": 500,
+  "eval_samples": 2048,
+  "seed": 49,
+  "resume": false,
+  "output": "/content/drive/MyDrive/ANC_Research/results_mlp_16_seed49",
+  "datasets": 10,
+  "known": 100,
+  "unknown": 10,
+  "key_modes": "fresh,fixed",
+  "use_best": true,
+  "bits": 16,
+  "architecture": "mlp",
+  "device": "cpu"
+}

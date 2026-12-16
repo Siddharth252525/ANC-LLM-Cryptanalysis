@@ -1,0 +1,22 @@
+{
+  "mode": "train",
+  "epochs": 15000,
+  "batch": 256,
+  "ab_lr": 0.002,
+  "eve_lr": 0.001,
+  "eve_steps": 2,
+  "warmup": 600,
+  "eval_every": 500,
+  "eval_samples": 2048,
+  "seed": 42,
+  "resume": false,
+  "output": "/content/drive/MyDrive/ANC_Research/results_conv_16",
+  "datasets": 10,
+  "known": 100,
+  "unknown": 10,
+  "key_modes": "fresh,fixed",
+  "use_best": false,
+  "bits": 16,
+  "architecture": "conv",
+  "device": "cuda"
+}

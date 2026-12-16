@@ -1,0 +1,3 @@
+model,bits,seed,llm,datasets,predictions,correct_bits,total_bits,accuracy_percent,dataset_std,ci95_lower,ci95_upper,exact_recovery
+MLP,64,49,chatgpt,10,100,5980,6400,93.4375,1.6103775868479486,92.28550527199948,94.58949472800052,5
+MLP,64,49,claude,10,100,5959,6400,93.109375,1.5103268651465263,92.02895224671771,94.18979775328229,7
