@@ -1,6 +1,6 @@
 # Data and code availability status
 
-**Research code and data uploaded to the author's GitHub repository. An archival DOI is pending.**
+**Research code and data archived with Zenodo DOI https://doi.org/10.5281/zenodo.25275547 (GitHub release v1.0.1).**
 
 ## Imported research evidence
 
@@ -22,10 +22,10 @@ See [DRIVE_IMPORT_STATUS.md](DRIVE_IMPORT_STATUS.md), [DRIVE_COLLECTION_AUDIT.md
 2. Large trained checkpoint files were excluded from the Google Drive collection, so trained models cannot yet be directly restored from this repository.
 3. A fully dependency-pinned clean training/scoring re-execution has not been performed.
 4. Parameter-matched comparisons, independent multi-seed neural replications, and LLM-specific positive controls were not established by the current evidence.
-5. **No Zenodo or other archival DOI has been assigned.** A GitHub URL is not a DOI.
+5. **Zenodo archive DOI:** https://doi.org/10.5281/zenodo.25275547. The DOI identifies the available archived source and datasets, not a complete independent reproduction or the journal article.
 
 ## Public-release intent
 
-The research author has explicitly authorized release of their independently written code and research evidence. Repository visibility is an account setting; confirm it is set to **Public** before announcing public availability. Public read access does not grant a particular software reuse license unless an explicit license is provided.
+The research author has explicitly authorized release of their independently written code and research evidence. The GitHub repository was verified as **Public** on 16 December 2026. Public read access does not grant a particular software reuse license unless an explicit license is provided.
 
 This is research material for a standalone paper under revision, and not a verified production-grade cryptographic system.
