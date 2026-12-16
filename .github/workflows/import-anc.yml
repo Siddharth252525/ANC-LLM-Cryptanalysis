@@ -1,0 +1,27 @@
+name: Import ANC Research Archive
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out private repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Verify and import uploaded research archives
+        run: python scripts/import_drive_archive.py
+      - name: Commit research evidence
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Experiments LLM_Predictions Results Archive Training Audit_Misc DRIVE_IMPORT_STATUS.md
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Import SHA-256 verified Drive research evidence"
+            git push
+          fi
