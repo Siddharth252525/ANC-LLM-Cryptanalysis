@@ -1,6 +1,6 @@
 # ANC–LLM Cryptanalysis — Experimental Research Archive
 
-> **Research code and experimental data archive | manuscript under revision | DOI pending**
+> **Research code and experimental data archive | manuscript under revision | DOI assigned**
 
 This repository contains available implementations and analysis outputs for evaluating adversarial neural cryptography (ANC) against prompt-based LLM and conventional machine-learning plaintext reconstruction attacks.
 
@@ -46,12 +46,18 @@ The full reproducibility claim, model-version provenance, checkpoint audit and e
 
 ## Publication status
 
-This is a standalone research study. No conference publication title or confidential reviewer correspondence is part of this repository. The project author has authorized public release of the code and data. GitHub visibility is set in repository settings. Do not describe a GitHub URL as a DOI; an actual archival DOI will be added after an external deposit. This archive reports the results actually conducted and preserves explicit provenance and repeatability limitations.
+This is a standalone research study. No conference publication title or confidential reviewer correspondence is part of this repository. The project author has authorized public release of the code and data. GitHub visibility is set in repository settings. Do not describe a GitHub URL as a DOI; the Zenodo archive DOI is https://doi.org/10.5281/zenodo.25275547. This archive reports the results actually conducted and preserves explicit provenance and repeatability limitations.
 
 ## Licensing
 
 No software or dataset reuse license has been selected yet. Public access does not automatically grant permission for reuse or redistribution. A license should be added after the author decides the intended rights.
 
+
+## Archived research release
+
+- **Zenodo archive DOI:** https://doi.org/10.5281/zenodo.25275547
+- **GitHub release:** [v1.0.1](https://github.com/Siddharth252525/ANC-LLM-Cryptanalysis/releases/tag/v1.0.1)
+- Zenodo displayed the release as **Published** on 16 December 2026. This DOI identifies the code/data archive, **not the journal article**.
 
 ## Verification and release notes
 
