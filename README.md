@@ -1,6 +1,6 @@
 # ANC–LLM Cryptanalysis — Experimental Research Archive
 
-> **Private research repository | preliminary reproducibility package | no DOI yet**
+> **Research code and experimental data archive | manuscript under revision | DOI pending**
 
 This repository contains available implementations and analysis outputs for evaluating adversarial neural cryptography (ANC) against prompt-based LLM and conventional machine-learning plaintext reconstruction attacks.
 
@@ -46,8 +46,19 @@ The full reproducibility claim, model-version provenance, checkpoint audit and e
 
 ## Publication status
 
-This is a standalone research study. No conference publication title or confidential reviewer correspondence is part of this repository. The repository is currently private. Do not describe this GitHub URL as a DOI. For a DOI-linked code archive, obtain author approval, verify the data/code, make an approved release, and deposit it in a DOI-assigning repository such as Zenodo.
+This is a standalone research study. No conference publication title or confidential reviewer correspondence is part of this repository. The project author has authorized public release of the code and data. GitHub visibility is set in repository settings. Do not describe a GitHub URL as a DOI; an actual archival DOI will be added after an external deposit. This archive reports the results actually conducted and preserves explicit provenance and repeatability limitations.
 
-## License
+## Licensing
 
-Not yet selected. Do not assume permission to relicense or redistribute externally without author agreement.
+No software or dataset reuse license has been selected yet. Public access does not automatically grant permission for reuse or redistribution. A license should be added after the author decides the intended rights.
+
+
+## Verification and release notes
+
+- [Repository integrity audit](VERIFICATION_REPORT_2026-12-16.md)
+- [Reconciliation of Random Forest experimental runs](Audit_Misc/RF_DISCREPANCY_RECONCILIATION_2026-12-16.md)
+- [Dataset verification script](scripts/verify_anc_archive.py)
+- [December 2026 import status](DRIVE_IMPORT_STATUS.md)
+- [Submission-readiness checklist](TODAY_SUBMISSION_READINESS_2026-12-16.md)
+
+**Key publication boundary:** The source datasets and scored predictions are available, but model checkpoints and complete original LLM model/version/generation metadata are not all archived. The software archive has not been independently rerun end-to-end. The underlying results should not be interpreted as proof of cryptographic security.
